@@ -1,6 +1,6 @@
 # Applications
 
-Last generated: 2026-12-11
+Last generated: 2026-12-12
 
 | ID | Company | Role | Location | Category | Status | Applied | Link |
 |---|---|---|---|---|---|---|---|
@@ -11,9 +11,12 @@ Last generated: 2026-12-11
 | APP-0009 | Albourne | Private Markets Investment Due Diligence Intern |  | Investing / VC / Hedge Funds | Applied | 2026-03-11 |  |
 | APP-0045 | Amazon | Program Manager Intern – Summer 2027 (ID: 10575248) |  | Product | Applied | 2026-11-19 | [Open](https://account.amazon.jobs/en-US/applicant/jobs/10575248/apply) |
 | APP-0012 | American Express | 2027 Product Management, Global Commercial Services | NY | Other | Applied | 2026-11-06 | [Open](https://careers.americanexpress.com/de/sites/CX_1/job/26011916/apply/section/1) |
+| APP-0051 | American Express | Campus PM |  | Product | Applied | 2026-12-11 | [Open](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/my-profile) |
 | APP-0035 | Anduril | 2027 Business Operations Intern |  |  | Applied | 2026-11-06 | [Open](https://my.greenhouse.io/dashboard) |
+| APP-0050 | Appian | PM |  | Product | Applied | 2026-12-11 | [Open](https://job-boards.greenhouse.io/appian/jobs/8041243?gh_src=Simplify) |
 | APP-0010 | Citadel / Citadel Securities | Campus 26 - Asia Quantitative Research Analyst / Intern | Asia | Quant & Trading | Applied | 2026-02-20 |  |
 | APP-0013 | Coinbase | Associate Product Manager Intern | San Francisco, CA | Other | Applied | 2026-11-06 | [Open](https://job-boards.greenhouse.io/embed/job_app?token=8168322&for=coinbase) |
+| APP-0049 | Databricks | PM | Berlin, Serbia, Netherlands (3) |  | Applied | 2026-12-11 |  |
 | APP-0043 | Fanatics collectibles | Summer 2027 Internship - Product Management Intern |  |  | Applied | 2026-11-15 | [Open](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009?gh_src=Simplify) |
 | APP-0032 | GenuisAI | Engineering Intern (Summer 2027) |  | Engineering & Technical | Applied | 2026-11-06 | [Open](https://jobs.ashbyhq.com/geniusai/06198681-5c9d-40fa-aa68-ac92b65227c4/application) |
 | APP-0041 | Google | Associate Product Manager BS/MS Intern, 2027 | London | Product | Applied | 2026-11-12 | [Open](https://www.google.com/about/careers/applications/jobs/results/103464941339452102-associate-product-manager-bsms-intern-2027?utm_source=chatgpt.com) |
