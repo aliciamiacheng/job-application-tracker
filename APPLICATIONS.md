@@ -1,11 +1,14 @@
 # Applications
 
-Last generated: 2026-12-12
+Last generated: 2026-12-13
 
 | ID | Company | Role | Location | Category | Status | Applied | Link |
 |---|---|---|---|---|---|---|---|
 | APP-0036 | Profound (FULL TIME APPLY) | a lot |  | AI & Tech | Interested |  | [Open](https://jobs.ashbyhq.com/Profound) |
 | APP-0020 | Accenture | Entry Level Advisory Summer Analyst - Various Locations - NAELFY27 | Nyc |  | Started |  | [Open](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Chicago-Accenture-Tower-Corp/Entry-Level-Advisory-Development-Program---Process-Excellence-Summer-Analyst---NAELFY27_R00354373/apply?source=acn_5) |
+| APP-0053 | Illumio | PM | sunnyvale, CA | Product | Started | 2026-12-12 | [Open](https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3/application?embed=true) |
+| APP-0054 | Nasdaq | product intern |  |  | Started | 2026-12-12 |  |
+| APP-0052 | Pinterest | PM |  | Product | Started | 2026-12-12 |  |
 | APP-0015 | Roblox | [Summer 2027] Product Management Intern | San Mateo | Other | Started |  | [Open](https://careers.roblox.com/jobs/8143981) |
 | APP-0014 | SWIRE (APPLY JAN) | Swire Summer internship programme | Hong Kong | Other | Started |  | [Open](https://careers.swire.com/en/careers/swire-summer-internship-programme) |
 | APP-0009 | Albourne | Private Markets Investment Due Diligence Intern |  | Investing / VC / Hedge Funds | Applied | 2026-03-11 |  |
