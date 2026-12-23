@@ -1,6 +1,6 @@
 # Applications
 
-Last generated: 2026-12-22
+Last generated: 2026-12-23
 
 | ID | Company | Role | Location | Category | Status | Applied | Link |
 |---|---|---|---|---|---|---|---|
@@ -10,6 +10,7 @@ Last generated: 2026-12-22
 | APP-0054 | Nasdaq | product intern |  |  | Started | 2026-12-12 |  |
 | APP-0052 | Pinterest | PM |  | Product | Started | 2026-12-12 |  |
 | APP-0015 | Roblox | [Summer 2027] Product Management Intern | San Mateo | Other | Started |  | [Open](https://careers.roblox.com/jobs/8143981) |
+| APP-0055 | Salesforce | Summer 2027 Intern - Product & Program Management | NYC, SF | Product | Started | 2026-12-23 | [Open](https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/userHome) |
 | APP-0014 | SWIRE (APPLY JAN) | Swire Summer internship programme | Hong Kong | Other | Started |  | [Open](https://careers.swire.com/en/careers/swire-summer-internship-programme) |
 | APP-0009 | Albourne | Private Markets Investment Due Diligence Intern |  | Investing / VC / Hedge Funds | Applied | 2026-03-11 |  |
 | APP-0045 | Amazon | Program Manager Intern – Summer 2027 (ID: 10575248) |  | Product | Applied | 2026-11-19 | [Open](https://account.amazon.jobs/en-US/applicant/jobs/10575248/apply) |
@@ -50,8 +51,8 @@ Last generated: 2026-12-22
 | APP-0034 | Tiktok | AI Safety Evaluation & Governance Product Manager Intern (TikTok-Platform Responsibility-Feed Safety) - 2027 Summer | San Jose | Engineering & Technical | Applied | 2026-11-06 | [Open](https://lifeattiktok.com/position/application?utm_source=Simplify) |
 | APP-0005 | Morgan Stanley | 2027 Institutional Equity Division Quantitative Finance Summer Analyst / Associate Program | Hong Kong | Quant & Trading | Assessment | 2026-08-16 | [Open](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-0b9edecd07d4/candidate/so/pm/1/pl/1/opp/21270-2027-Institutional-Equity-Division-Quantitative-Finance-Summer-Analyst-Associate-Program-Hong-Kong/en-GB) |
 | APP-0018 | OC&C Strategy Consultants | Associate Consultant Summer Internship 2027 (London Office) | London | Consulting | Assessment | 2026-10-03 |  |
-| APP-0029 | Databricks | Product Management Intern (Summer 2027) |  | Product | Interview | 2026-11-06 | [Open](https://www.databricks.com/company/careers/university-recruiting---product/product-management-intern-summer-2027-6883068002?gh_jid=6883068002&gh_src=Simplify) |
 | APP-0025 | Jane Street | Sales and Trading Internship, May-August | Hong Kong |  | Interview | 2026-10-28 | [Open](https://www.janestreet.com/join-jane-street/apply/8630687002/) |
+| APP-0029 | Databricks | Product Management Intern (Summer 2027) |  | Product | Rejected | 2026-11-06 | [Open](https://www.databricks.com/company/careers/university-recruiting---product/product-management-intern-summer-2027-6883068002?gh_jid=6883068002&gh_src=Simplify) |
 | APP-0027 | Fidelity | nvestment Directing Summer Internship Programme 2027 - Hong Kong | Hong Kong | Markets & Finance | Rejected | 2026-10-28 | [Open](https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/user-737165/candidate/eform/868847/save_page) |
 | APP-0019 | L.E.K. Consulting | Summer DDA Associate - 2027 |  | Consulting | Rejected | 2026-10-03 |  |
 | APP-0008 | PineBridge Investments | Intern - Fixed Income | Hong Kong | Markets & Finance | Rejected | 2026-03-11 | [Open](https://pinebridge.wd5.myworkdayjobs.com/en-US/PineBridge_Career_Site/job/Intern---Fixed-Income_R-02064) |
