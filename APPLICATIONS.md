@@ -1,16 +1,14 @@
 # Applications
 
-Last generated: 2026-12-23
+Last generated: 2026-12-24
 
 | ID | Company | Role | Location | Category | Status | Applied | Link |
 |---|---|---|---|---|---|---|---|
 | APP-0036 | Profound (FULL TIME APPLY) | a lot |  | AI & Tech | Interested |  | [Open](https://jobs.ashbyhq.com/Profound) |
 | APP-0020 | Accenture | Entry Level Advisory Summer Analyst - Various Locations - NAELFY27 | Nyc |  | Started |  | [Open](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Chicago-Accenture-Tower-Corp/Entry-Level-Advisory-Development-Program---Process-Excellence-Summer-Analyst---NAELFY27_R00354373/apply?source=acn_5) |
 | APP-0053 | Illumio | PM | sunnyvale, CA | Product | Started | 2026-12-12 | [Open](https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3/application?embed=true) |
-| APP-0054 | Nasdaq | product intern |  |  | Started | 2026-12-12 |  |
 | APP-0052 | Pinterest | PM |  | Product | Started | 2026-12-12 |  |
 | APP-0015 | Roblox | [Summer 2027] Product Management Intern | San Mateo | Other | Started |  | [Open](https://careers.roblox.com/jobs/8143981) |
-| APP-0055 | Salesforce | Summer 2027 Intern - Product & Program Management | NYC, SF | Product | Started | 2026-12-23 | [Open](https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/userHome) |
 | APP-0014 | SWIRE (APPLY JAN) | Swire Summer internship programme | Hong Kong | Other | Started |  | [Open](https://careers.swire.com/en/careers/swire-summer-internship-programme) |
 | APP-0009 | Albourne | Private Markets Investment Due Diligence Intern |  | Investing / VC / Hedge Funds | Applied | 2026-03-11 |  |
 | APP-0045 | Amazon | Program Manager Intern – Summer 2027 (ID: 10575248) |  | Product | Applied | 2026-11-19 | [Open](https://account.amazon.jobs/en-US/applicant/jobs/10575248/apply) |
@@ -35,6 +33,7 @@ Last generated: 2026-12-23
 | APP-0044 | Lousia AI | Product Strategy – London & New York Internship | NYC | AI & Tech | Applied | 2026-11-15 | [Open](https://louisa.ai/career/product-strategy-internships-new-york-mumbai-bangalore/) |
 | APP-0033 | Mercor | Research Intern | SF | AI & Tech | Applied | 2026-11-06 | [Open](https://www.mercor.com/careers/e6502490-37c6-471a-9ffb-cf397764c518/) |
 | APP-0004 | Morgan Stanley | 2027 Finance Summer Analyst Program | Hong Kong | Markets & Finance | Applied | 2026-08-18 | [Open](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-65914e293040/candidate/so/pm/1/pl/1/opp/21331-2027-Finance-Summer-Analyst-Program-Hong-Kong/en-GB) |
+| APP-0054 | Nasdaq | product intern |  |  | Applied | 2026-12-12 |  |
 | APP-0030 | Nvidia | Enterprise Platform Technical Marketing Engineer Intern - Summer 2027 |  | Engineering & Technical | Applied | 2026-11-06 | [Open](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/userHome) |
 | APP-0028 | Oliver Wyman | Summer Inter | Hong Kong | Consulting | Applied | 2026-10-28 | [Open](https://careers.marsh.com/global/en/job/MAMCGLOBALR359620EXTERNALENGLOBAL/Oliver-Wyman-Summer-Intern-2027-Hong-Kong) |
 | APP-0017 | Oliver Wyman | Summer Internship 2027 - London | London | Consulting | Applied | 2026-10-03 |  |
@@ -45,6 +44,7 @@ Last generated: 2026-12-23
 | APP-0007 | PineBridge Investments | Intern - Equities Fundamental |  | Markets & Finance | Applied | 2026-03-11 |  |
 | APP-0039 | Quadrillion Labs | SWE intern |  | Startups | Applied | 2026-11-07 | [Open](https://jobs.ashbyhq.com/quadrillion-labs/a4acc44c-31ce-41a0-ab44-2500487b4d05/application?embed=true&utm_source=chatgpt.com) |
 | APP-0037 | Sage (no visa) | Software Engineering Intern (Full Stack) – Summer 2027 | NYC |  | Applied | 2026-11-06 | [Open](https://my.greenhouse.io/dashboard, https://job-boards.greenhouse.io/sage49/jobs/6131185004?gh_src=c1w8gwd74us) |
+| APP-0055 | Salesforce | Summer 2027 Intern - Product & Program Management | NYC, SF | Product | Applied | 2026-12-23 | [Open](https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/userHome) |
 | APP-0042 | Salesforce | Summer 2027 Intern - Product Management | NYC/ SF |  | Applied | 2026-11-12 | [Open](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/userHome) |
 | APP-0016 | Simon-Kucher | Summer 2027 Intern - Americas Division [UG/Masters] | NYC | Consulting | Applied | 2026-10-03 | [Open](https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4261?c=simon-kucher&sq=summer%202027%20intern&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2027&source=Trackr) |
 | APP-0047 | Snowflake | Product Management | Menlo park | Product | Applied | 2026-12-06 | [Open](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf/application) |
