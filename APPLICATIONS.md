@@ -1,15 +1,13 @@
 # Applications
 
-Last generated: 2026-12-24
+Last generated: 2026-12-25
 
 | ID | Company | Role | Location | Category | Status | Applied | Link |
 |---|---|---|---|---|---|---|---|
 | APP-0036 | Profound (FULL TIME APPLY) | a lot |  | AI & Tech | Interested |  | [Open](https://jobs.ashbyhq.com/Profound) |
-| APP-0020 | Accenture | Entry Level Advisory Summer Analyst - Various Locations - NAELFY27 | Nyc |  | Started |  | [Open](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Chicago-Accenture-Tower-Corp/Entry-Level-Advisory-Development-Program---Process-Excellence-Summer-Analyst---NAELFY27_R00354373/apply?source=acn_5) |
-| APP-0053 | Illumio | PM | sunnyvale, CA | Product | Started | 2026-12-12 | [Open](https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3/application?embed=true) |
-| APP-0052 | Pinterest | PM |  | Product | Started | 2026-12-12 |  |
 | APP-0015 | Roblox | [Summer 2027] Product Management Intern | San Mateo | Other | Started |  | [Open](https://careers.roblox.com/jobs/8143981) |
 | APP-0014 | SWIRE (APPLY JAN) | Swire Summer internship programme | Hong Kong | Other | Started |  | [Open](https://careers.swire.com/en/careers/swire-summer-internship-programme) |
+| APP-0056 | Adobe | GTM AI Product Management Intern | San Jose | Product | Applied | 2026-12-25 | [Open](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced?Job_Application_ID=2c3b6663145d9001c0dff111fafe0000) |
 | APP-0009 | Albourne | Private Markets Investment Due Diligence Intern |  | Investing / VC / Hedge Funds | Applied | 2026-03-11 |  |
 | APP-0045 | Amazon | Program Manager Intern – Summer 2027 (ID: 10575248) |  | Product | Applied | 2026-11-19 | [Open](https://account.amazon.jobs/en-US/applicant/jobs/10575248/apply) |
 | APP-0012 | American Express | 2027 Product Management, Global Commercial Services | NY | Other | Applied | 2026-11-06 | [Open](https://careers.americanexpress.com/de/sites/CX_1/job/26011916/apply/section/1) |
@@ -22,6 +20,7 @@ Last generated: 2026-12-24
 | APP-0043 | Fanatics collectibles | Summer 2027 Internship - Product Management Intern |  |  | Applied | 2026-11-15 | [Open](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009?gh_src=Simplify) |
 | APP-0032 | GenuisAI | Engineering Intern (Summer 2027) |  | Engineering & Technical | Applied | 2026-11-06 | [Open](https://jobs.ashbyhq.com/geniusai/06198681-5c9d-40fa-aa68-ac92b65227c4/application) |
 | APP-0041 | Google | Associate Product Manager BS/MS Intern, 2027 | London | Product | Applied | 2026-11-12 | [Open](https://www.google.com/about/careers/applications/jobs/results/103464941339452102-associate-product-manager-bsms-intern-2027?utm_source=chatgpt.com) |
+| APP-0053 | Illumio | PM | sunnyvale, CA | Product | Applied | 2026-12-12 | [Open](https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3/application?embed=true) |
 | APP-0048 | Illumio | Technical Product Management |  |  | Applied | 2026-12-06 | [Open](https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af/application) |
 | APP-0046 | Intuit | Summer 2027 Product Manager Intern |  | Product | Applied | 2026-12-06 | [Open](https://intuit.avature.net/en_US/externalCareers/Profile) |
 | APP-0024 | Jane Street | Machine Learning Researcher Internship, May-August | Hong Kong |  | Applied | 2026-10-28 | [Open](https://www.janestreet.com/join-jane-street/apply/8596771002/) |
@@ -42,7 +41,9 @@ Last generated: 2026-12-24
 | APP-0003 | PIMCO | 2027 Summer Intern - Product Analyst, EMEA | EMEA | Product | Applied | 2026-09-21 |  |
 | APP-0002 | PIMCO | 2027 Summer Intern - Product Strategy Analyst, US |  | Other | Applied | 2026-09-21 | [Open](https://pimco.wd1.myworkdayjobs.com/en-US/pimco-careers/job/XMLNAME-2027-Summer-Intern---Product-Strategy-Analyst--US_R106626) |
 | APP-0007 | PineBridge Investments | Intern - Equities Fundamental |  | Markets & Finance | Applied | 2026-03-11 |  |
+| APP-0052 | Pinterest | PM |  | Product | Applied | 2026-12-12 |  |
 | APP-0039 | Quadrillion Labs | SWE intern |  | Startups | Applied | 2026-11-07 | [Open](https://jobs.ashbyhq.com/quadrillion-labs/a4acc44c-31ce-41a0-ab44-2500487b4d05/application?embed=true&utm_source=chatgpt.com) |
+| APP-0057 | Rubrik | Product Management Intern (Identity Resilience), Summer 2027 |  | Product | Applied | 2026-12-25 | [Open](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) |
 | APP-0037 | Sage (no visa) | Software Engineering Intern (Full Stack) – Summer 2027 | NYC |  | Applied | 2026-11-06 | [Open](https://my.greenhouse.io/dashboard, https://job-boards.greenhouse.io/sage49/jobs/6131185004?gh_src=c1w8gwd74us) |
 | APP-0055 | Salesforce | Summer 2027 Intern - Product & Program Management | NYC, SF | Product | Applied | 2026-12-23 | [Open](https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/userHome) |
 | APP-0042 | Salesforce | Summer 2027 Intern - Product Management | NYC/ SF |  | Applied | 2026-11-12 | [Open](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/userHome) |
@@ -52,6 +53,7 @@ Last generated: 2026-12-24
 | APP-0005 | Morgan Stanley | 2027 Institutional Equity Division Quantitative Finance Summer Analyst / Associate Program | Hong Kong | Quant & Trading | Assessment | 2026-08-16 | [Open](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-0b9edecd07d4/candidate/so/pm/1/pl/1/opp/21270-2027-Institutional-Equity-Division-Quantitative-Finance-Summer-Analyst-Associate-Program-Hong-Kong/en-GB) |
 | APP-0018 | OC&C Strategy Consultants | Associate Consultant Summer Internship 2027 (London Office) | London | Consulting | Assessment | 2026-10-03 |  |
 | APP-0025 | Jane Street | Sales and Trading Internship, May-August | Hong Kong |  | Interview | 2026-10-28 | [Open](https://www.janestreet.com/join-jane-street/apply/8630687002/) |
+| APP-0020 | Accenture | Entry Level Advisory Summer Analyst - Various Locations - NAELFY27 | Nyc |  | Rejected | 2026-12-25 | [Open](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Chicago-Accenture-Tower-Corp/Entry-Level-Advisory-Development-Program---Process-Excellence-Summer-Analyst---NAELFY27_R00354373/apply?source=acn_5) |
 | APP-0029 | Databricks | Product Management Intern (Summer 2027) |  | Product | Rejected | 2026-11-06 | [Open](https://www.databricks.com/company/careers/university-recruiting---product/product-management-intern-summer-2027-6883068002?gh_jid=6883068002&gh_src=Simplify) |
 | APP-0027 | Fidelity | nvestment Directing Summer Internship Programme 2027 - Hong Kong | Hong Kong | Markets & Finance | Rejected | 2026-10-28 | [Open](https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/user-737165/candidate/eform/868847/save_page) |
 | APP-0019 | L.E.K. Consulting | Summer DDA Associate - 2027 |  | Consulting | Rejected | 2026-10-03 |  |
