@@ -37,12 +37,14 @@ Last generated: 2026-12-27
 | APP-0028 | Oliver Wyman | Summer Inter | Hong Kong | Consulting | Applied | 2026-10-28 | [Open](https://careers.marsh.com/global/en/job/MAMCGLOBALR359620EXTERNALENGLOBAL/Oliver-Wyman-Summer-Intern-2027-Hong-Kong) |
 | APP-0017 | Oliver Wyman | Summer Internship 2027 - London | London | Consulting | Applied | 2026-10-03 |  |
 | APP-0031 | Oracle | OH Product Manager Intern - OVIP |  |  | Applied | 2026-11-06 | [Open](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/my-profile) |
+| APP-0059 | Oscar Health | TPM | NYC | Product | Applied | 2026-12-27 | [Open](https://oscarhealth.com/careers/jobs/8484122-technical-product-manager-intern?gh_jid=8484122) |
 | APP-0038 | PACE | Member of Technical Staff, Intern | nyc | Engineering & Technical | Applied | 2026-11-06 | [Open](https://jobs.ashbyhq.com/withpace/9acdae91-3834-4c08-8579-fd14ff40a76b/application?utm_source=chatgpt.com) |
 | APP-0003 | PIMCO | 2027 Summer Intern - Product Analyst, EMEA | EMEA | Product | Applied | 2026-09-21 |  |
 | APP-0002 | PIMCO | 2027 Summer Intern - Product Strategy Analyst, US |  | Other | Applied | 2026-09-21 | [Open](https://pimco.wd1.myworkdayjobs.com/en-US/pimco-careers/job/XMLNAME-2027-Summer-Intern---Product-Strategy-Analyst--US_R106626) |
 | APP-0007 | PineBridge Investments | Intern - Equities Fundamental |  | Markets & Finance | Applied | 2026-03-11 |  |
 | APP-0052 | Pinterest | PM |  | Product | Applied | 2026-12-12 |  |
 | APP-0039 | Quadrillion Labs | SWE intern |  | Startups | Applied | 2026-11-07 | [Open](https://jobs.ashbyhq.com/quadrillion-labs/a4acc44c-31ce-41a0-ab44-2500487b4d05/application?embed=true&utm_source=chatgpt.com) |
+| APP-0058 | Roblox | [2027] Analytics Data Product Intern | San Mateo, CA | Product | Applied | 2026-12-27 | [Open](https://careers.roblox.com/jobs/8347779?gh_jid=8347779&gh_src=Simplify) |
 | APP-0057 | Rubrik | Product Management Intern (Identity Resilience), Summer 2027 |  | Product | Applied | 2026-12-25 | [Open](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) |
 | APP-0037 | Sage (no visa) | Software Engineering Intern (Full Stack) – Summer 2027 | NYC |  | Applied | 2026-11-06 | [Open](https://my.greenhouse.io/dashboard, https://job-boards.greenhouse.io/sage49/jobs/6131185004?gh_src=c1w8gwd74us) |
 | APP-0055 | Salesforce | Summer 2027 Intern - Product & Program Management | NYC, SF | Product | Applied | 2026-12-23 | [Open](https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/userHome) |
