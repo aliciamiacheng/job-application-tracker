@@ -6,7 +6,6 @@ Last generated: 2027-01-02
 |---|---|---|---|---|---|---|---|
 | APP-0036 | Profound (FULL TIME APPLY) | a lot |  | AI & Tech | Interested |  | [Open](https://jobs.ashbyhq.com/Profound) |
 | APP-0015 | Roblox | [Summer 2027] Product Management Intern | San Mateo | Other | Started |  | [Open](https://careers.roblox.com/jobs/8143981) |
-| APP-0014 | SWIRE (APPLY JAN) | Swire Summer internship programme | Hong Kong | Other | Started |  | [Open](https://careers.swire.com/en/careers/swire-summer-internship-programme) |
 | APP-0056 | Adobe | GTM AI Product Management Intern | San Jose | Product | Applied | 2026-12-25 | [Open](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced?Job_Application_ID=2c3b6663145d9001c0dff111fafe0000) |
 | APP-0009 | Albourne | Private Markets Investment Due Diligence Intern |  | Investing / VC / Hedge Funds | Applied | 2026-03-11 |  |
 | APP-0045 | Amazon | Program Manager Intern – Summer 2027 (ID: 10575248) |  | Product | Applied | 2026-11-19 | [Open](https://account.amazon.jobs/en-US/applicant/jobs/10575248/apply) |
@@ -52,6 +51,7 @@ Last generated: 2027-01-02
 | APP-0042 | Salesforce | Summer 2027 Intern - Product Management | NYC/ SF |  | Applied | 2026-11-12 | [Open](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/userHome) |
 | APP-0016 | Simon-Kucher | Summer 2027 Intern - Americas Division [UG/Masters] | NYC | Consulting | Applied | 2026-10-03 | [Open](https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4261?c=simon-kucher&sq=summer%202027%20intern&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2027&source=Trackr) |
 | APP-0047 | Snowflake | Product Management | Menlo park | Product | Applied | 2026-12-06 | [Open](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf/application) |
+| APP-0014 | SWIRE (APPLY JAN) | Swire Summer internship programme | Hong Kong | Strategy & Operations | Applied | 2027-01-02 | [Open](https://careers.swire.com/en/careers/swire-summer-internship-programme) |
 | APP-0034 | Tiktok | AI Safety Evaluation & Governance Product Manager Intern (TikTok-Platform Responsibility-Feed Safety) - 2027 Summer | San Jose | Engineering & Technical | Applied | 2026-11-06 | [Open](https://lifeattiktok.com/position/application?utm_source=Simplify) |
 | APP-0005 | Morgan Stanley | 2027 Institutional Equity Division Quantitative Finance Summer Analyst / Associate Program | Hong Kong | Quant & Trading | Assessment | 2026-08-16 | [Open](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-0b9edecd07d4/candidate/so/pm/1/pl/1/opp/21270-2027-Institutional-Equity-Division-Quantitative-Finance-Summer-Analyst-Associate-Program-Hong-Kong/en-GB) |
 | APP-0018 | OC&C Strategy Consultants | Associate Consultant Summer Internship 2027 (London Office) | London | Consulting | Assessment | 2026-10-03 |  |
